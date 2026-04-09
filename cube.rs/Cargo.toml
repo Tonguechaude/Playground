@@ -1,0 +1,8 @@
+[package]
+name = "cube"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "cube"
+path = "src/cube.rs"
